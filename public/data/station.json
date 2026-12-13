@@ -1,15 +1,15 @@
 {
-  "lastCheckedAt": "2026-12-12T10:32:57.744Z",
+  "lastCheckedAt": "2026-12-13T02:22:06.686Z",
   "lastSnapshotAt": "2026-05-24T23:17:17.731Z",
   "lastSnapshotId": "2026-05-24-1917",
   "lastForecastChangeAt": "2026-05-19T00:01:46.030Z",
   "lastForecastChangeSummary": "Storm timing shifted. Forecast improving. Moisture retreating eastward.",
   "localConditions": {
-    "temperatureF": 36,
-    "condition": "CLEAR",
-    "windDirection": "SE",
-    "windSpeedMph": 21,
-    "observedAt": "2026-12-12T10:05:00+00:00"
+    "temperatureF": 54,
+    "condition": "LIGHT RAIN",
+    "windDirection": "S",
+    "windSpeedMph": 46,
+    "observedAt": "2026-12-13T01:45:00+00:00"
   },
   "lastMajorShiftAt": "2026-05-19T00:01:46.030Z",
   "lastMajorShiftSummary": "Storm timing shifted. Forecast improving. Moisture retreating eastward.",
